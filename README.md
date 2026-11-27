@@ -1,16 +1,17 @@
-## Hi there 👋
+# nildoxzbr
 
-<!--
-**saboracaiteria/saboracaiteria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Criador do **nildoxzbr AI Coding IDE** — a primeira IDE Android com compilador APK nativo on-device e motor de IA gratuito.
 
-Here are some ideas to get you started:
+## Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[nildoxzbr AI Coding IDE](https://github.com/saboracaiteria/AI-Coding-IDE)** — IDE Android com compilacao nativa de APK (AAPT2, ECJ, D8, Apksig), motor nildoxzbr AI (1, 2, 3, 4) e Google Flow Engine para midia.
+- **[Vitrine Oficial](https://saboracaiteria.github.io/AI-Coding-IDE/)** — Site oficial com download do APK.
+
+## Onde me encontrar
+
+- YouTube: [@nildoxzbr](https://www.youtube.com/@nildoxzbr)
+- GitHub: [@saboracaiteria](https://github.com/saboracaiteria)
+
+## Sobre
+
+Desenvolvimento mobile, IA integrada, compilacao de APK no celular, vibecoding e engenharia de software 100% mobile. Programe, compile e publique direto do seu Android.
